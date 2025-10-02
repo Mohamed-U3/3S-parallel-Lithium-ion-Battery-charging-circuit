@@ -92,7 +92,7 @@ Mechatronics Engineer / Embedded Hardware \& Software Designer
 
 - Designed using KiCad EDA 9.0.3
 - Inspired by robust battery management requirements in embedded applications
-- Inspired by GreatScott! Youtube channel
+- Inspired by GreatScott!, Electronoobs Youtube channels
 
 ***
 

@@ -13731,9 +13731,9 @@
 		(layer "Cmts.User")
 		(uuid "2dc6fbe3-b1ac-438d-8397-9bdcab29ba57")
 		(pts
-			(xy 70.5 60.5) (xy 90.5 60.5)
+			(xy 70.5 41.5) (xy 90.5 41.5)
 		)
-		(height 3)
+		(height -3.25)
 		(orientation 0)
 		(format
 			(prefix "")
@@ -13753,7 +13753,7 @@
 			(keep_text_aligned yes)
 		)
 		(gr_text "20"
-			(at 80.5 62.35 0)
+			(at 80.5 37.1 0)
 			(layer "Cmts.User")
 			(uuid "2dc6fbe3-b1ac-438d-8397-9bdcab29ba57")
 			(effects
